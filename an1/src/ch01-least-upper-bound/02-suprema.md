@@ -393,7 +393,7 @@ Let \( F \) be an ordered field, \( A \subseteq F \), and let \( U(A) \) be the 
 
 ::: {.solution}
 (a) (\( \imp \)) If \( s \) is a supremum, then \( s \in U(A) \) by (S1), and \( s \le M \) for every \( M \in U(A) \) by (S2). So \( s \) is an element of \( U(A) \) and a lower bound of \( U(A) \), which is @def-maximum's definition of minimum.
-(\( \Leftarrow \)) If \( s = \min U(A) \), then \( s \in U(A) \), which is (S1), and \( s \le M \) for every \( M \in U(A) \), which is (S2).
+(\( \impby \)) If \( s = \min U(A) \), then \( s \in U(A) \), which is (S1), and \( s \le M \) for every \( M \in U(A) \), which is (S2).
 
 (b) Let \( M \in U(B) \). For every \( a \in A \) we have \( a \in B \), so \( a \le M \). Hence \( M \in U(A) \).
 

@@ -100,7 +100,7 @@ Reflection \( x \mapsto -x \) reverses every inequality (@thm-ordered-field-rule
 
 (b) (\( \imp \)) Suppose \( t \) is an infimum of \( A \). By (I1), \( t \) is a lower bound of \( A \), so by (a), \( -t \) is an upper bound of \( -A \): this is (S1) for \( -t \). For (S2), let \( M \) be an upper bound of \( -A \). By (a) applied to \( m = -M \), the element \( -M \) is a lower bound of \( A \). By (I2), \( -M \le t \), and so \( -t \le M \) by @thm-ordered-field-rules (a). Hence \( -t \) is a supremum of \( -A \).
 
-(\( \Leftarrow \)) Suppose \( -t \) is a supremum of \( -A \). By (S1) and (a), \( t \) is a lower bound of \( A \): this is (I1). For (I2), let \( m \) be a lower bound of \( A \). By (a), \( -m \) is an upper bound of \( -A \), so (S2) gives \( -t \le -m \), that is, \( m \le t \). Hence \( t \) is an infimum of \( A \).
+(\( \impby \)) Suppose \( -t \) is a supremum of \( -A \). By (S1) and (a), \( t \) is a lower bound of \( A \): this is (I1). For (I2), let \( m \) be a lower bound of \( A \). By (a), \( -m \) is an upper bound of \( -A \), so (S2) gives \( -t \le -m \), that is, \( m \le t \). Hence \( t \) is an infimum of \( A \).
 
 The final sentence follows from (b) with \( t \coloneqq -\sup(-A) \), since \( -t = \sup(-A) \).
 :::
