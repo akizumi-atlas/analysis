@@ -332,7 +332,7 @@ Let \( P \subseteq \nR(x) \) be the set of positive elements defined in this sec
 1. Show that every nonzero \( f \in \nR(x) \) can be written as \( p/q \) with the leading coefficient of \( q \) positive, and that then \( f \in P \) if and only if the leading coefficient of \( p \) is positive.
 2. Show that for every nonzero \( f \), exactly one of \( f \in P \) and \( -f \in P \) holds.
 3. Show that if \( f, g \in P \), then \( f g \in P \) and \( f + g \in P \).
-4. Deduce the order axioms of @def-ordered-field for \( < \): trichotomy, transitivity, \( f < g \Rightarrow f + h < g + h \), and \( f, g > 0 \Rightarrow f g > 0 \).
+4. Deduce the order axioms of @def-ordered-field for \( < \): trichotomy, transitivity, \( f < g \imp f + h < g + h \), and \( f, g > 0 \imp f g > 0 \).
 :::
 
 :::
