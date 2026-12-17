@@ -150,8 +150,8 @@ Every rule is proved by the same move: turn a comparison into a statement about 
 
 (f) Let \( a > 0 \). Then \( a^{-1} \ne 0 \), since otherwise \( 1 = a a^{-1} = a \cdot 0 = 0 \), contradicting (F7). Hence \( (a^{-1})^2 > 0 \) by (e), and \( a^{-1} = a \cdot (a^{-1})^2 \) is a product of two positive elements, so \( a^{-1} > 0 \) by (O4). Now let \( 0 < a < b \). Then \( b > 0 \) by (O2), so \( a^{-1} > 0 \) and \( b^{-1} > 0 \), and \( a^{-1} b^{-1} > 0 \) by (O4). Multiplying \( a < b \) by this positive element, (c) gives \( a \cdot a^{-1} b^{-1} < b \cdot a^{-1} b^{-1} \), which simplifies to \( b^{-1} < a^{-1} \).
 
-(g) (\( \Rightarrow \)) Suppose \( 0 \le a < b \). Then \( b > 0 \) by the mixed chain \( 0 \le a < b \). If \( a = 0 \), then \( a^2 = 0 < b^2 \) by (e). If \( a > 0 \), then (c) applied to \( a < b \), once with the positive factor \( a \) and once with the positive factor \( b \), gives \( a^2 < ab \) and \( ab < b^2 \), so \( a^2 < b^2 \) by (O2).
-(\( \Leftarrow \)) Suppose \( a^2 < b^2 \). By (O1), either \( a < b \), or \( a = b \), or \( b < a \). If \( a = b \) then \( a^2 = b^2 \), and if \( 0 \le b < a \) then \( b^2 < a^2 \) by the forward direction with the roles of \( a \) and \( b \) swapped. Either conclusion contradicts \( a^2 < b^2 \) by (O1). Hence \( a < b \).
+(g) (\( \imp \)) Suppose \( 0 \le a < b \). Then \( b > 0 \) by the mixed chain \( 0 \le a < b \). If \( a = 0 \), then \( a^2 = 0 < b^2 \) by (e). If \( a > 0 \), then (c) applied to \( a < b \), once with the positive factor \( a \) and once with the positive factor \( b \), gives \( a^2 < ab \) and \( ab < b^2 \), so \( a^2 < b^2 \) by (O2).
+(\( \impby \)) Suppose \( a^2 < b^2 \). By (O1), either \( a < b \), or \( a = b \), or \( b < a \). If \( a = b \) then \( a^2 = b^2 \), and if \( 0 \le b < a \) then \( b^2 < a^2 \) by the forward direction with the roles of \( a \) and \( b \) swapped. Either conclusion contradicts \( a^2 < b^2 \) by (O1). Hence \( a < b \).
 
 (h) By (e) and (O3), \( 1 + 1 > 0 + 1 = 1 > 0 \), so \( 2 > 0 \) by (O2); in particular \( 2 \ne 0 \) and \( \frac12 > 0 \) by (f). If \( a < b \), then (O3) gives \( a + a < a + b \) and \( a + b < b + b \), that is, \( 2a < a + b < 2b \), where \( a + a = (1 + 1)a = 2a \) by (F9). Multiplying by \( \frac12 > 0 \) using (c) gives \( a < \frac{a + b}{2} < b \). This proves the theorem.
 :::
@@ -219,15 +219,15 @@ The definition of \( \abs{x} \) has two cases, so each part is proved by checkin
 
 (c) If \( x \ge 0 \), then \( x = \abs{x} \), and \( -\abs{x} = -x \le 0 \le x \). If \( x < 0 \), then \( -\abs{x} = x \), and \( x < 0 < -x = \abs{x} \).
 
-(d) (\( \Rightarrow \)) Suppose \( \abs{x} \le r \). By (c), \( x \le \abs{x} \le r \). Also \( -r \le -\abs{x} \) by @thm-ordered-field-rules (a), and \( -\abs{x} \le x \) by (c), so \( -r \le x \).
-(\( \Leftarrow \)) Suppose \( -r \le x \le r \). If \( x \ge 0 \), then \( \abs{x} = x \le r \). If \( x < 0 \), then \( \abs{x} = -x \le r \), because \( -r \le x \) gives \( -x \le r \) by @thm-ordered-field-rules (a).
+(d) (\( \imp \)) Suppose \( \abs{x} \le r \). By (c), \( x \le \abs{x} \le r \). Also \( -r \le -\abs{x} \) by @thm-ordered-field-rules (a), and \( -\abs{x} \le x \) by (c), so \( -r \le x \).
+(\( \impby \)) Suppose \( -r \le x \le r \). If \( x \ge 0 \), then \( \abs{x} = x \le r \). If \( x < 0 \), then \( \abs{x} = -x \le r \), because \( -r \le x \) gives \( -x \le r \) by @thm-ordered-field-rules (a).
 The strict version is the same argument with \( < \) in place of \( \le \) wherever \( r \) appears.
 :::
 
 Part (d), applied to \( x - a \) in place of \( x \), is the single most used equivalence in this book. Adding \( a \) throughout by (O3), it reads
 \[
 \abs{x - a} < r
-\quad\iff\quad
+\quad\eqv\quad
 a - r < x < a + r .
 \]{#eq-abs-interval}
 In words: *\( x \) is within distance \( r \) of \( a \) exactly when \( x \) lies in the open interval of radius \( r \) centered at \( a \)*. Here, for \( a \le b \) in \( F \), the **intervals** are \( (a, b) \coloneqq \{ x \in F : a < x < b \} \), \( [a, b] \coloneqq \{ x \in F : a \le x \le b \} \), and \( (a, b] \), \( [a, b) \) similarly; in the degenerate case \( a = b \), the closed interval \( [a, a] = \{ a \} \) is a single point and the other three are empty; \( (a, \infty) \coloneqq \{ x \in F : x > a \} \), and the other unbounded intervals are defined in the same way. The symbol \( \infty \) here is part of the name of a set, not an element of \( F \). From Chapter 2 on, every statement "\( a_n \) is close to \( L \)" is turned into two inequalities by @eq-abs-interval, and back.

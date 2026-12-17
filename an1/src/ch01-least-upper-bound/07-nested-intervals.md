@@ -413,15 +413,15 @@ Let \( A \subseteq \nR \) be nonempty, and let \( s \) be an upper bound of \( A
 :::
 
 ::: {.solution}
-By @fd1:prp-equivalence-cycle it suffices to prove (i) \( \Rightarrow \) (ii) \( \Rightarrow \) (iii) \( \Rightarrow \) (i).
+By @fd1:prp-equivalence-cycle it suffices to prove (i) \( \imp \) (ii) \( \imp \) (iii) \( \imp \) (i).
 
-*(i) \( \Rightarrow \) (ii).* This is @cor-sup-approximation, or @thm-sup-epsilon (\( \Rightarrow \)) with \( \varepsilon = \frac1n \).
+*(i) \( \imp \) (ii).* This is @cor-sup-approximation, or @thm-sup-epsilon (\( \imp \)) with \( \varepsilon = \frac1n \).
 
-*(ii) \( \Rightarrow \) (iii).* Let \( u < s \). By @cor-archimedean-epsilon there is \( n \), depending on \( s - u \), with \( \frac1n < s - u \). By (ii) some \( a \in A \) has \( a > s - \frac1n > u \), so \( u \) is not an upper bound.
+*(ii) \( \imp \) (iii).* Let \( u < s \). By @cor-archimedean-epsilon there is \( n \), depending on \( s - u \), with \( \frac1n < s - u \). By (ii) some \( a \in A \) has \( a > s - \frac1n > u \), so \( u \) is not an upper bound.
 
-*(iii) \( \Rightarrow \) (i).* (S1) holds because \( s \) is an upper bound. For (S2), let \( M \) be an upper bound. By (iii), \( M < s \) is impossible, so \( s \le M \) by trichotomy.
+*(iii) \( \imp \) (i).* (S1) holds because \( s \) is an upper bound. For (S2), let \( M \) be an upper bound. By (iii), \( M < s \) is impossible, so \( s \le M \) by trichotomy.
 
-The cycle is the method of *Logic and Proof*, Chapter 2 for equivalences (@fd1:prp-equivalence-cycle). Here (ii) \( \Rightarrow \) (iii) is the only arrow with content: it is where the Archimedean property turns the special widths \( \frac1n \) into every width.
+The cycle is the method of *Logic and Proof*, Chapter 2 for equivalences (@fd1:prp-equivalence-cycle). Here (ii) \( \imp \) (iii) is the only arrow with content: it is where the Archimedean property turns the special widths \( \frac1n \) into every width.
 :::
 
 ::: {#exr-nested-intervals-r2}

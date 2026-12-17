@@ -25,7 +25,7 @@ The bound is an element of \( F \), and nothing requires it to belong to \( A \)
 For the interval \( (0, 1) \) in \( \nR \), the numbers \( 1 \), \( \frac32 \), and \( 2026 \) are all upper bounds, and \( 0 \) and \( -17 \) are lower bounds. Upper bounds are never unique: if \( M \) is one, so is every \( M' \ge M \), by transitivity. A minimal change gives a nonexample: \( \frac12 \) is **not** an upper bound of \( (0, 1) \), because \( \frac34 \in (0, 1) \) and \( \frac34 > \frac12 \). One element above \( M \) is enough to spoil it. Negating the definition quantifier by quantifier (the negation rules are the subject of *Logic and Proof*, Chapter 6),
 \[
 M \text{ is not an upper bound of } A
-\quad\iff\quad
+\quad\eqv\quad
 \exists a \in A : \ a > M ,
 \]
 where we have used trichotomy to rewrite "not \( a \le M \)" as "\( a > M \)".
@@ -97,7 +97,7 @@ In symbols, \( s \) is a supremum of \( A \) in \( F \) when
 \[
 \bigl( \forall a \in A : \ a \le s \bigr)
 \ \text{ and } \
-\bigl( \forall M \in F : \ (\forall a \in A : a \le M) \Rightarrow s \le M \bigr).
+\bigl( \forall M \in F : \ (\forall a \in A : a \le M) \imp s \le M \bigr).
 \]
 
 In words: (S1) says that \( s \) sits above the whole set. (S2) says that no upper bound sits below \( s \); every upper bound is at least \( s \). So \( s \) is an upper bound (S1), and it is the least one (S2). The words "in \( F \)" matter: \( s \) must be an element of \( F \), and the upper bounds \( M \) in (S2) range over \( F \). The same set of rationals can have a supremum when viewed in one field and none when viewed in another, and that is precisely the phenomenon this chapter is about.
@@ -392,8 +392,8 @@ Let \( F \) be an ordered field, \( A \subseteq F \), and let \( U(A) \) be the 
 :::
 
 ::: {.solution}
-(a) (\( \Rightarrow \)) If \( s \) is a supremum, then \( s \in U(A) \) by (S1), and \( s \le M \) for every \( M \in U(A) \) by (S2). So \( s \) is an element of \( U(A) \) and a lower bound of \( U(A) \), which is @def-maximum's definition of minimum.
-(\( \Leftarrow \)) If \( s = \min U(A) \), then \( s \in U(A) \), which is (S1), and \( s \le M \) for every \( M \in U(A) \), which is (S2).
+(a) (\( \imp \)) If \( s \) is a supremum, then \( s \in U(A) \) by (S1), and \( s \le M \) for every \( M \in U(A) \) by (S2). So \( s \) is an element of \( U(A) \) and a lower bound of \( U(A) \), which is @def-maximum's definition of minimum.
+(\( \impby \)) If \( s = \min U(A) \), then \( s \in U(A) \), which is (S1), and \( s \le M \) for every \( M \in U(A) \), which is (S2).
 
 (b) Let \( M \in U(B) \). For every \( a \in A \) we have \( a \in B \), so \( a \le M \). Hence \( M \in U(A) \).
 

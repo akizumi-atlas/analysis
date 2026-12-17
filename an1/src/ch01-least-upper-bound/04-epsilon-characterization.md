@@ -17,7 +17,7 @@ Let \( A \subseteq \nR \) and let \( s \in \nR \) be an upper bound of \( A \). 
 In symbols, for an upper bound \( s \) of \( A \):
 \[
 s = \sup A
-\quad\iff\quad
+\quad\eqv\quad
 \forall \varepsilon > 0 \ \ \exists a \in A : \ s - \varepsilon < a \ (\le s) .
 \]
 The part in parentheses is automatic, since \( s \) is an upper bound; it is written to show where \( a \) lies.
@@ -42,15 +42,15 @@ The part in parentheses is automatic, since \( s \) is an upper bound; it is wri
 ::: {.idea}
 Draw the band \( (s - \varepsilon, s] \) just below \( s \). The theorem says: \( s \) is the supremum exactly when every such band, however thin, contains a point of \( A \).
 
-(\( \Rightarrow \)) The number \( s - \varepsilon \) is smaller than \( s \), so it cannot be an upper bound, by (S2). Not being an upper bound means precisely that some element of \( A \) lies above it.
+(\( \imp \)) The number \( s - \varepsilon \) is smaller than \( s \), so it cannot be an upper bound, by (S2). Not being an upper bound means precisely that some element of \( A \) lies above it.
 
-(\( \Leftarrow \)) We need (S2): every upper bound \( M \) satisfies \( s \le M \). Suppose some upper bound \( M \) lies below \( s \). Then the band between \( M \) and \( s \) contains no point of \( A \), and the hypothesis says every band does. So the band of width \( s - M \), that is, the hypothesis with \( \varepsilon = s - M \), gives the contradiction.
+(\( \impby \)) We need (S2): every upper bound \( M \) satisfies \( s \le M \). Suppose some upper bound \( M \) lies below \( s \). Then the band between \( M \) and \( s \) contains no point of \( A \), and the hypothesis says every band does. So the band of width \( s - M \), that is, the hypothesis with \( \varepsilon = s - M \), gives the contradiction.
 :::
 
 ::: {.proof}
-(\( \Rightarrow \)) Suppose \( s = \sup A \), and let \( \varepsilon > 0 \). Then \( s - \varepsilon < s \) by @thm-ordered-field-rules (a). If \( s - \varepsilon \) were an upper bound of \( A \), then (S2) would give \( s \le s - \varepsilon \), contradicting \( s - \varepsilon < s \) by trichotomy. So \( s - \varepsilon \) is not an upper bound of \( A \), which means there is \( a \in A \) with \( a > s - \varepsilon \).
+(\( \imp \)) Suppose \( s = \sup A \), and let \( \varepsilon > 0 \). Then \( s - \varepsilon < s \) by @thm-ordered-field-rules (a). If \( s - \varepsilon \) were an upper bound of \( A \), then (S2) would give \( s \le s - \varepsilon \), contradicting \( s - \varepsilon < s \) by trichotomy. So \( s - \varepsilon \) is not an upper bound of \( A \), which means there is \( a \in A \) with \( a > s - \varepsilon \).
 
-(\( \Leftarrow \)) Suppose that for every \( \varepsilon > 0 \) there is \( a \in A \) with \( a > s - \varepsilon \). Since \( s \) is an upper bound of \( A \) by hypothesis, (S1) holds, and it remains to check (S2). Let \( M \) be an upper bound of \( A \), and suppose, for a contradiction, that \( M < s \). Put \( \varepsilon \coloneqq s - M \), which is positive by @thm-ordered-field-rules (a). By hypothesis there is \( a \in A \) with \( a > s - \varepsilon = M \). This contradicts \( M \) being an upper bound of \( A \). Hence \( s \le M \) by trichotomy, which is (S2). So \( s = \sup A \).
+(\( \impby \)) Suppose that for every \( \varepsilon > 0 \) there is \( a \in A \) with \( a > s - \varepsilon \). Since \( s \) is an upper bound of \( A \) by hypothesis, (S1) holds, and it remains to check (S2). Let \( M \) be an upper bound of \( A \), and suppose, for a contradiction, that \( M < s \). Put \( \varepsilon \coloneqq s - M \), which is positive by @thm-ordered-field-rules (a). By hypothesis there is \( a \in A \) with \( a > s - \varepsilon = M \). This contradicts \( M \) being an upper bound of \( A \). Hence \( s \le M \) by trichotomy, which is (S2). So \( s = \sup A \).
 :::
 
 The theorem does not use the axiom. It holds in any ordered field, and it **recognizes** a supremum; the axiom is what guarantees that there is one to recognize. The two halves are used differently. The forward direction is how a known supremum is **used**: it hands us elements of \( A \) as close to \( \sup A \) as we like. The backward direction is how a candidate is **confirmed**: it replaces "every upper bound is at least \( s \)" by "every band below \( s \) meets \( A \)", which can be checked by writing down an element.
@@ -117,7 +117,7 @@ Let \( A \subseteq \nR \) be nonempty and bounded above. For every \( n \in \nZ_
 :::
 
 ::: {.proof}
-By @ax-least-upper-bound, \( \sup A \) exists. Let \( n \in \nZ_{>0} \). Then \( n > 0 \), and \( \frac1n > 0 \) by @thm-ordered-field-rules (f). By @thm-sup-epsilon (\( \Rightarrow \)) with \( \varepsilon = \frac1n \), there is \( a_n \in A \) with \( a_n > \sup A - \frac1n \), and \( a_n \le \sup A \) by (S1).
+By @ax-least-upper-bound, \( \sup A \) exists. Let \( n \in \nZ_{>0} \). Then \( n > 0 \), and \( \frac1n > 0 \) by @thm-ordered-field-rules (f). By @thm-sup-epsilon (\( \imp \)) with \( \varepsilon = \frac1n \), there is \( a_n \in A \) with \( a_n > \sup A - \frac1n \), and \( a_n \le \sup A \) by (S1).
 :::
 
 The corollary gives, for each \( n \) separately, an element \( a_n \). Choosing one for every \( n \) at once, so as to form a sequence \( (a_n) \), is a use of the axiom of countable choice; we flag it and move on. Once limits are defined in Chapter 2, this says that \( \sup A \) is the limit of a sequence from \( A \). We call the move **sup approximation**: "\( \sup A - \frac1n \) is not an upper bound, so some \( a_n \in A \) exceeds it."
@@ -194,7 +194,7 @@ Let \( A, B \subseteq \nR \) be nonempty and bounded above. Then \( A + B \) is 
 *Try it first (ten minutes): the inequality \( \le \) takes one line. Try to prove \( \ge \).*
 
 ::: {.idea}
-The attempt that comes first to mind takes \( a = \sup A \) and \( b = \sup B \): then \( a + b \in A + B \), and (S1) for \( \sup(A + B) \) gives \( \ge \) at once. It fails because a supremum need not belong to its set: for \( A = B = (0, 1) \), the number \( 2 \) is not in \( A + B = (0, 2) \). (The last exercise of this section takes that attempt apart.) The repair is to use elements that are only **close** to the suprema, which is what @thm-sup-epsilon (\( \Rightarrow \)) supplies.
+The attempt that comes first to mind takes \( a = \sup A \) and \( b = \sup B \): then \( a + b \in A + B \), and (S1) for \( \sup(A + B) \) gives \( \ge \) at once. It fails because a supremum need not belong to its set: for \( A = B = (0, 1) \), the number \( 2 \) is not in \( A + B = (0, 2) \). (The last exercise of this section takes that attempt apart.) The repair is to use elements that are only **close** to the suprema, which is what @thm-sup-epsilon (\( \imp \)) supplies.
 
 So we prove the equality as **two inequalities**.
 
@@ -208,7 +208,7 @@ By @ax-least-upper-bound, \( \sup A \) and \( \sup B \) exist. Choosing \( a_0 \
 
 (\( \le \)) Let \( a \in A \) and \( b \in B \). By (S1), \( a \le \sup A \) and \( b \le \sup B \), so \( a + b \le \sup A + \sup B \) by @thm-ordered-field-rules (b). Hence \( \sup A + \sup B \) is an upper bound of \( A + B \). By @ax-least-upper-bound, \( \sup(A + B) \) exists, and by (S2), \( \sup(A + B) \le \sup A + \sup B \).
 
-(\( \ge \)) Let \( \varepsilon > 0 \). Then \( \frac{\varepsilon}{2} > 0 \). By @thm-sup-epsilon (\( \Rightarrow \)), there are \( a \in A \) and \( b \in B \) (both depending on \( \varepsilon \)) with
+(\( \ge \)) Let \( \varepsilon > 0 \). Then \( \frac{\varepsilon}{2} > 0 \). By @thm-sup-epsilon (\( \imp \)), there are \( a \in A \) and \( b \in B \) (both depending on \( \varepsilon \)) with
 \[
 a > \sup A - \tfrac{\varepsilon}{2}
 \quad\text{and}\quad
@@ -223,7 +223,7 @@ This holds for every \( \varepsilon > 0 \). If we had \( \sup(A + B) < \sup A + 
 The two inequalities and trichotomy give \( \sup(A + B) = \sup A + \sup B \).
 :::
 
-The answer to the prompt: with \( \varepsilon \) in place of \( \varepsilon/2 \) the proof gives \( \sup(A + B) > \sup A + \sup B - 2\varepsilon \) for every \( \varepsilon > 0 \), and that is still enough, since \( 2\varepsilon \) runs through all positive numbers as \( \varepsilon \) does. Halving is a convenience: it makes the final inequality come out with exactly \( \varepsilon \), which is the form @thm-sup-epsilon (\( \Leftarrow \)) asks for.
+The answer to the prompt: with \( \varepsilon \) in place of \( \varepsilon/2 \) the proof gives \( \sup(A + B) > \sup A + \sup B - 2\varepsilon \) for every \( \varepsilon > 0 \), and that is still enough, since \( 2\varepsilon \) runs through all positive numbers as \( \varepsilon \) does. Halving is a convenience: it makes the final inequality come out with exactly \( \varepsilon \), which is the form @thm-sup-epsilon (\( \impby \)) asks for.
 
 The halves of the proof use the two halves of the definition. The first inequality used only that each supremum is an upper bound (S1) and that \( \sup(A + B) \) is least (S2). The second used that each of \( \sup A \) and \( \sup B \) is least, in its \( \varepsilon \) form, and that \( \sup(A + B) \) is an upper bound. We call the pattern **equality by two inequalities**: prove \( \le \) by exhibiting an upper bound, and \( \ge \) with an \( \varepsilon \).
 
@@ -289,7 +289,7 @@ Let \( A, B \subseteq \nR \) be nonempty and bounded above. Prove that \( A \cup
 :::
 
 ::: {.solution}
-Let \( m \coloneqq \max\{ \sup A, \sup B \} \); both suprema exist by @ax-least-upper-bound. If \( x \in A \cup B \), then \( x \le \sup A \le m \) or \( x \le \sup B \le m \), so \( m \) is an upper bound of \( A \cup B \), which is nonempty. By symmetry we may assume \( m = \sup A \). Given \( \varepsilon > 0 \), @thm-sup-epsilon (\( \Rightarrow \)) gives \( a \in A \) with \( a > \sup A - \varepsilon = m - \varepsilon \), and \( a \in A \cup B \). By @thm-sup-epsilon (\( \Leftarrow \)), \( \sup(A \cup B) = m \).
+Let \( m \coloneqq \max\{ \sup A, \sup B \} \); both suprema exist by @ax-least-upper-bound. If \( x \in A \cup B \), then \( x \le \sup A \le m \) or \( x \le \sup B \le m \), so \( m \) is an upper bound of \( A \cup B \), which is nonempty. By symmetry we may assume \( m = \sup A \). Given \( \varepsilon > 0 \), @thm-sup-epsilon (\( \imp \)) gives \( a \in A \) with \( a > \sup A - \varepsilon = m - \varepsilon \), and \( a \in A \cup B \). By @thm-sup-epsilon (\( \impby \)), \( \sup(A \cup B) = m \).
 :::
 
 ::: {#exr-epsilon-characterization-b3}
@@ -361,7 +361,7 @@ Let \( A, B \subseteq \nR \) be nonempty.
 :::
 
 ::: {.solution}
-(a) Let \( s \coloneqq \sup A + \sup B \), where both suprema exist by @ax-least-upper-bound. *Upper bound:* for \( a \in A \), \( b \in B \), (S1) and @thm-ordered-field-rules (b) give \( a + b \le s \). *Band condition:* let \( \varepsilon > 0 \); then \( \frac{\varepsilon}{2} > 0 \), and @thm-sup-epsilon (\( \Rightarrow \)) gives \( a \in A \) and \( b \in B \), depending on \( \varepsilon \), with \( a > \sup A - \frac{\varepsilon}{2} \) and \( b > \sup B - \frac{\varepsilon}{2} \). Adding, \( a + b > s - \varepsilon \), and \( a + b \in A + B \). By @thm-sup-epsilon (\( \Leftarrow \)), \( s = \sup(A + B) \).
+(a) Let \( s \coloneqq \sup A + \sup B \), where both suprema exist by @ax-least-upper-bound. *Upper bound:* for \( a \in A \), \( b \in B \), (S1) and @thm-ordered-field-rules (b) give \( a + b \le s \). *Band condition:* let \( \varepsilon > 0 \); then \( \frac{\varepsilon}{2} > 0 \), and @thm-sup-epsilon (\( \imp \)) gives \( a \in A \) and \( b \in B \), depending on \( \varepsilon \), with \( a > \sup A - \frac{\varepsilon}{2} \) and \( b > \sup B - \frac{\varepsilon}{2} \). Adding, \( a + b > s - \varepsilon \), and \( a + b \in A + B \). By @thm-sup-epsilon (\( \impby \)), \( s = \sup(A + B) \).
 
 (b) \( \inf(A + B) = \inf A + \inf B \). Indeed \( -(A + B) = (-A) + (-B) \), since \( -(a + b) = (-a) + (-b) \). By @thm-inf-neg-sup (a), \( -A \) and \( -B \) are nonempty and bounded above, so (a) and @thm-greatest-lower-bound give
 \[
@@ -377,7 +377,7 @@ Here \( A + B \) is bounded below because \( -(A + B) \) is bounded above, by (a
 **Marking scheme.** (10 points)
 - 1: (a) says why \( \sup A \), \( \sup B \) exist and why \( A + B \) is nonempty.
 - 2: (a) shows \( \sup A + \sup B \) is an upper bound of \( A + B \), adding the two (S1) inequalities.
-- 3: (a) fixes an arbitrary \( \varepsilon > 0 \), obtains \( a \in A \) and \( b \in B \), **depending on \( \varepsilon \)**, within \( \varepsilon/2 \) of their suprema, and concludes with @thm-sup-epsilon (\( \Leftarrow \)).
+- 3: (a) fixes an arbitrary \( \varepsilon > 0 \), obtains \( a \in A \) and \( b \in B \), **depending on \( \varepsilon \)**, within \( \varepsilon/2 \) of their suprema, and concludes with @thm-sup-epsilon (\( \impby \)).
 - 2: (b) reduces to (a) through \( -(A + B) = (-A) + (-B) \) and @thm-greatest-lower-bound, including why \( A + B \) is bounded below.
 - 2: (c) produces, for an arbitrary \( M \), an element of \( A + B \) above \( M \).
 Fatal errors (0 for the step): taking \( a = \sup A \in A \); choosing one \( a \) before \( \varepsilon \) is fixed; proving only \( \le \) in (a).
