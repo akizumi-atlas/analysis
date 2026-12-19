@@ -131,7 +131,7 @@
   - Non-Borel Lebesgue set (subset of the Cantor set): MT.4's notes expect it from MT.1; MT.3 §05 builds it as `exm-lebesgue-not-borel` via φ(x) = x + F(x) (needs the Cantor function, which MT.3 defines as `lem-cantor-function` if MT.1/AN2.9 do not). Pick one home; if MT.1 keeps it, MT.3 §05 cites it and keeps only the composition consequence.
   - `lem-nonmeasurable-inside` (every positive-measure set has a non-measurable subset): MT.3 §05 proves it unless MT.1 does.
   - Label clash check: MT.1 may use `def-outer-measure` for Lebesgue exterior measure; then MT.3's abstract one is `def-abstract-outer-measure`.
-- authoring/NOTATION.md rows: 𝓐 (`\sA`) algebra of sets; σ(𝓔) generated σ-algebra; 𝓑(X) Borel σ-algebra — `\sB` is taken (LA basis), propose new macro `\Bor`; μ* outer measure; μ̄, 𝓜̄ completion; δₓ Dirac; # counting measure; T_*μ pushforward; μ_F Lebesgue–Stieltjes measure; μ|_E restriction; H^s Hausdorff outer measure (example only).
+- authoring/NOTATION.md rows: 𝓐 (`\cA`) algebra of sets; σ(𝓔) generated σ-algebra; 𝓑(X) Borel σ-algebra — `\cB` is taken (LA basis), propose new macro `\Bor`; μ* outer measure; μ̄, 𝓜̄ completion; δₓ Dirac; # counting measure; T_*μ pushforward; μ_F Lebesgue–Stieltjes measure; μ|_E restriction; H^s Hausdorff outer measure (example only).
 
 ## MT.2 (ch03, S1 blueprint 2026-10-25)
 
